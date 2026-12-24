@@ -5,7 +5,7 @@ closing prices with their times, corners, team statistics, line-ups, events and 
 statistics. All tables join on `Match_ID`.
 
 **The file on sale for Big 6 Europe is a different one**: one row per match, with the opening and closing odds of Pinnacle, Bet365,
-Unibet, Betfair and Betsson. Its free sample is in `../opening_closing_sample/`: **[→ Get the opening & closing file on Gumroad](https://sportsdataolivier.gumroad.com/l/uooqdc?utm_source=github&utm_medium=sample_readme&utm_campaign=big6_open_close&utm_content=custom_files)**.
+Unibet, Betfair and Betsson. Its free sample is in `../opening_closing_sample/`: **[→ Get the opening & closing file on Whop](https://whop.com/oliviersportsdata/timestamped-football-odds-pinnacle/?utm_source=github&utm_medium=sample_readme&utm_campaign=big6_open_close&utm_content=whop_custom_files)** · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/uooqdc?utm_source=github&utm_medium=sample_readme&utm_campaign=big6_open_close&utm_content=custom_files).
 
 **To order the tables of this folder**, send your list (competitions, seasons, bookmakers, markets) to
 contact@oliviersportsdata.com: I confirm the coverage first, then build the file from the same data, with the same checks.
